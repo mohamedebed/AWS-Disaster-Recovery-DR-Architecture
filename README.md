@@ -23,8 +23,7 @@ Included:
 ---
 
 ## 🏗 Architecture
-See full diagram:
-diagram/aws-dr-diagram.png
+See full diagram in the repo.
 
 ---
 
@@ -49,8 +48,7 @@ diagram/aws-dr-diagram.png
 ---
 
 ## 📊 Sizing & Cost Awareness
-Detailed sizing based on AWS Pricing Calculator:
-docs/sizing-estimation.md
+Detailed sizing based on AWS Pricing Calculator to make sure and control the budget.
 
 ---
 
